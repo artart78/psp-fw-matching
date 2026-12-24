@@ -38,6 +38,7 @@ check-fw100: lib
 
 check: check-fw100
 	@$(MAKE) -C modules/dmacman check
+	@$(MAKE) -C modules/clockgen check
 
 clean:
 	@$(MAKE) -s -C lib clean

@@ -99,6 +99,79 @@
 	IMPORT_FUNC_ORD  "ThreadManForKernel", 04, 0x812346E4, sceKernelClearEventFlag
 #endif
 #endif
+#ifdef F_ThreadManForKernel_0006
+#if NID_SORTED
+	IMPORT_FUNC_ORD  "ThreadManForKernel", D6DA4BA1, 0xD6DA4BA1, sceKernelCreateSema
+#else
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 05, 0xD6DA4BA1, sceKernelCreateSema
+#endif
+#endif
+#ifdef F_ThreadManForKernel_0007
+#if NID_SORTED
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 28B6489C, 0x28B6489C, sceKernelDeleteSema
+#else
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 06, 0x28B6489C, sceKernelDeleteSema
+#endif
+#endif
+#ifdef F_ThreadManForKernel_0008
+#if NID_SORTED
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 3F53E640, 0x3F53E640, sceKernelSignalSema
+#else
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 07, 0x3F53E640, sceKernelSignalSema
+#endif
+#endif
+#ifdef F_ThreadManForKernel_0009
+#if NID_SORTED
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 4E3A1105, 0x4E3A1105, sceKernelWaitSema
+#else
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 08, 0x4E3A1105, sceKernelWaitSema
+#endif
+#endif
+#ifdef F_ThreadManForKernel_0010
+#if NID_SORTED
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 58B1F937, 0x58B1F937, sceKernelPollSema
+#else
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 09, 0x58B1F937, sceKernelPollSema
+#endif
+#endif
+#ifdef F_ThreadManForKernel_0011
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 0DDCD2C9, 0x0DDCD2C9, sceKernelTryLockMutex
+#endif
+#ifdef F_ThreadManForKernel_0012
+	IMPORT_FUNC_ORD  "ThreadManForKernel", 6B30100F, 0x6B30100F, sceKernelUnlockMutex
+#endif
+#ifdef F_ThreadManForKernel_0013
+	IMPORT_FUNC_ORD  "ThreadManForKernel", B011B11F, 0xB011B11F, sceKernelLockMutex
+#endif
+#ifdef F_ThreadManForKernel_0014
+	IMPORT_FUNC_ORD  "ThreadManForKernel", B7D098C6, 0xB7D098C6, sceKernelCreateMutex
+#endif
+#ifdef F_ThreadManForKernel_0015
+	IMPORT_FUNC_ORD  "ThreadManForKernel", F8170FBE, 0xF8170FBE, sceKernelDeleteMutex
+#endif
+
+#ifdef F_sceSysEventForKernel_0000
+	IMPORT_START "sceSysEventForKernel", ((0x0001 << 16) | LIB_VER), 5, 1
+#endif
+#ifdef F_sceSysEventForKernel_0001
+	IMPORT_FUNC_ORD  "sceSysEventForKernel", CD9E4BB5, 0xCD9E4BB5, sceKernelRegisterSysEventHandler
+#endif
+#ifdef F_sceSysEventForKernel_0002
+	IMPORT_FUNC_ORD  "sceSysEventForKernel", D7D3FDCD, 0xD7D3FDCD, sceKernelUnregisterSysEventHandler
+#endif
+
+#ifdef F_sceI2c_driver_0000
+	IMPORT_START "sceI2c_driver", ((0x0001 << 16) | LIB_VER), 5, 1
+#endif
+#ifdef F_sceI2c_driver_0001
+	IMPORT_FUNC_ORD  "sceI2c_driver", I2C_ORD_SETCLK, I2C_NID_SETCLK, sceI2cSetClock
+#endif
+#ifdef F_sceI2c_driver_0002
+	IMPORT_FUNC_ORD  "sceI2c_driver", I2C_ORD_TX, I2C_NID_TX, sceI2cMasterTransmit
+#endif
+#ifdef F_sceI2c_driver_0003
+	IMPORT_FUNC_ORD  "sceI2c_driver", I2C_ORD_TXRX, I2C_NID_TXRX, sceI2cMasterTransmitReceive
+#endif
 
 #ifdef F_sceSuspendForKernel_0000
 	IMPORT_START "sceSuspendForKernel", ((0x0001 << 16) | LIB_VER), 5, 1

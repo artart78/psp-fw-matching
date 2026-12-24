@@ -61,8 +61,8 @@ MOD_ENTRY ?= module_start
 
 define BUILD_SINGLE_TU_FW
 $(1): build/$(1)/$(TARGET).prx
-check-$(1): build/$(1)/$(TARGET).prx
-	@ORIG_FW_DIR=$(ORIG_FW_DIR) python3 $(CHECK_PRX) $(REL_PRX) build/{fw}/$(TARGET).prx $(1)
+$(if $(filter-out 100,$(1)),check-$(1): build/$(1)/$(TARGET).prx
+	@ORIG_FW_DIR=$$(ORIG_FW_DIR) python3 $$(CHECK_PRX) $$(REL_PRX) build/{fw}/$$(TARGET).prx $(1))
 build/$(1)/$(TARGET).prx: $(2) $(GENERIC_MOD_C) $(6) $(7) $(10)
 	@mkdir -p build/$(1)
 	$(TC_BIN)/psp-gcc-$(3) $(4) -G0 -nostdlib -fno-ident $(MOD_BASE_INC) -c $(2) -o build/$(1)/$(TARGET).o
@@ -70,7 +70,7 @@ build/$(1)/$(TARGET).prx: $(2) $(GENERIC_MOD_C) $(6) $(7) $(10)
 	$(TC_BIN)/psp-gcc-$(3) -O2 -G0 -nostdlib -fno-ident $(MOD_BASE_INC) $(COMMON_INC) $(MOD_META_BASE) $(9) -c $(GENERIC_MOD_C) -o build/$(1)/module.o
 	$(BUILD_EXPORTS) -b $(6) > build/$(1)/exports.c
 	$(TC_BIN)/psp-gcc-$(3) -O2 -G0 -nostdlib -fno-ident $(MOD_BASE_INC) -I$(UOFW)/include -fno-builtin -c build/$(1)/exports.c -o build/$(1)/exports.o
-	$(TC_BIN)/psp-gcc-$(3) -nostdlib -L$(LIB_DIR)/$(5) -Wl,-q,-T$(7),-e,$(MOD_ENTRY) build/$(1)/$(TARGET).o build/$(1)/module.o $(if $(10),build/$(1)/data.o) $(MOD_LIBS) build/$(1)/exports.o -o build/$(1)/$(TARGET).elf
+	$(TC_BIN)/psp-gcc-$(3) -nostdlib $(addprefix -L$(LIB_DIR)/,$(5)) -Wl,-q,-T$(7),-e,$(MOD_ENTRY) build/$(1)/$(TARGET).o build/$(1)/module.o $(if $(10),build/$(1)/data.o) $(MOD_LIBS) build/$(1)/exports.o -o build/$(1)/$(TARGET).elf
 	$(FIXUP_IMPORTS) build/$(1)/$(TARGET).elf
 	$(KPRXGEN) --layout=$(8) build/$(1)/$(TARGET).elf $$@
 endef

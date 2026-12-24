@@ -2,7 +2,8 @@
 
 Standalone multi-firmware matching build package for PSP system modules:
 - **60 FW 1.00 modules** (`fw/modules/*`, byte-identical PRX builds).
-- **`dmacman`** (`fw/modules/dmacman/`): pure C decompilation across all **74** PSP firmware versions (`1.00` through `6.61go`), serving as the template for adding newer firmware versions to any other module without code duplication.
+- **`dmacman`** (`fw/modules/dmacman/`): pure C decompilation across all **74** PSP firmware versions (`1.00` through `6.61go`).
+- **`clockgen`** (`fw/modules/clockgen/`): pure C decompilation across all **74** PSP firmware versions (`1.00` through `6.61go`), with 100% code/data/reloc match across all 74 firmwares (`67/74` exact full-PRX byte-match + `7/74` `.comment`-only diff).
 
 ## Directory Structure
 
@@ -29,8 +30,8 @@ Standalone multi-firmware matching build package for PSP system modules:
   - `lib/` — Unified static stub libraries built into `lib/build/<era>/`:
     - `pspimport.s` — Shared stub macros (`IMPORT_START`, `IMPORT_FUNC`, `IMPORT_FUNC_ORD`, `IMPORT_FUNC_WITH_ALIAS`).
     - `src/100/*.S` — 80 FW 1.00 static stub libraries (`lib/build/100/`).
-    - `src/era/stubs.S` — Multi-FW era stub libraries (`lib/build/{150,200,260,600}/`).
-  - `modules/<name>/` — One directory per module (all 60 modules, including unified `dmacman/`). Every module supports `all`, `100`, `check`, `check-100`, and `clean`.
+    - `src/era/stubs.S` — Multi-FW era stub libraries (`lib/build/{150,200,260,600}/`) and randomized NID overlays (`lib/build/{370,380,395,500,630,660}/`).
+  - `modules/<name>/` — One directory per module (all 60 modules, including unified `dmacman/` and `clockgen/`). Every module supports `all`, `100`, `check`, `check-100`, and `clean`.
 
 ## Adding Newer FW Versions to Any Module
 
@@ -42,12 +43,16 @@ Standalone multi-firmware matching build package for PSP system modules:
 By default, `TOOLCHAIN_DIR` and `ORIG_FW_DIR` point to `../toolchains` and `../original-psp-fw-decrypted`, and can be overridden:
 
 ```bash
-# Build host tools + static libs + all 60 modules (including all 74 dmacman versions)
+# Build host tools + static libs + all 60 modules (including all 74 dmacman and clockgen versions)
 make -j8 all
 
 # Build / verify FW 1.00 across all 60 modules (60/60 byte-identical)
 make -j8 fw100
 make check-fw100
+
+# Build / verify all 74 clockgen versions (67/74 exact, 7/74 .comment-only)
+make -j8 clockgen
+make check-clockgen
 
 # Build / verify all 74 dmacman versions (66/74 exact, 7/74 .comment-only, 1/74 1.50 gcc1.5.1_src diff)
 make -j8 dmacman
