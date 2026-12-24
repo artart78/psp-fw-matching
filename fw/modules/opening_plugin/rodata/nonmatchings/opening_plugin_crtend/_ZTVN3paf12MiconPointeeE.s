@@ -1,0 +1,6 @@
+	.align 2
+	.globl _ZTVN3paf12MiconPointeeE
+_ZTVN3paf12MiconPointeeE:
+	.byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+	.word __executable_start + 0xfec
+	.word __executable_start + 0xffc

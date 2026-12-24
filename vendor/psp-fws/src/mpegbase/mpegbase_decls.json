@@ -1,0 +1,37 @@
+{
+ "funcs": {
+  "func_00000C04": "M2C_UNK func_00000C04();",
+  "func_00000C54": "M2C_UNK func_00000C54();",
+  "func_00000C7C": "void func_00000C7C(void);",
+  "func_00000CA4": "void func_00000CA4(void);",
+  "func_00000CC8": "void func_00000CC8(void);",
+  "func_000014C0": "M2C_UNK func_000014C0();",
+  "func_00001500": "M2C_UNK func_00001500();",
+  "func_00001528": "void func_00001528(void);",
+  "func_00001550": "void func_00001550(void);",
+  "func_00001574": "void func_00001574(void);",
+  "func_00001B98": "M2C_UNK func_00001B98();",
+  "func_00001BD4": "M2C_UNK func_00001BD4();",
+  "func_00001BFC": "void func_00001BFC(void);",
+  "func_00001C24": "void func_00001C24(void);",
+  "func_00001C48": "void func_00001C48(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceDmacplusAvcSetDestConf": "s32 sceDmacplusAvcSetDestConf(s32, s32, void *);",
+  "sceKernelCreateSema": "SceUID sceKernelCreateSema(const char *name, u32 attr, s32 init, s32 max, void *opt);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(SceUID id);",
+  "sceKernelPollSema": "s32 sceKernelPollSema(s32, s32);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(s32, s32);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(s32, s32, u32 *);",
+  "sceMeWrapper_driver_3D5F109C": "M2C_UNK sceMeWrapper_driver_3D5F109C(M2C_UNK);",
+  "sceMpegBaseInit": "s32 sceMpegBaseInit(void);"
+ },
+ "types": {
+  "hand_sceMpegbase_driver_0530BE4E": "typedef struct {\n    s16 coef[11];\n    s16 unk16;\n    s32 unk18;\n    s32 unk1C;\n    s32 sema;\n} SceMpegBaseCsc;"
+ },
+ "vars": {
+  "D_00002080": "extern SceMpegBaseCsc D_00002080;",
+  "D_000020A0": "extern s32 D_000020A0;",
+  "D_00002710": "extern s32 D_00002710;",
+  "D_00002740": "extern s32 D_00002740;"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "dwarf": [
+  "sceParseHttpStatusLine",
+  "strncmp_uc"
+ ],
+ "funcs": {
+  "func_000002D8": "int func_000002D8(const u8 *str, SceSize len, SceInt32 *major, SceInt32 *minor);",
+  "func_0000044C": "int func_0000044C(const u8 *str, SceSize len, SceInt32 *code);",
+  "func_00000564": "int func_00000564(u8 *buf, SceSize len, u8 **line, SceSize *linelen);",
+  "func_000005F0": "char func_000005F0(char c);",
+  "func_0000065C": "M2C_UNK *func_0000065C(void);",
+  "func_000006C4": "char func_000006C4(char c);",
+  "func_000006F0": "s32 func_000006F0(s32 c);",
+  "func_00000704": "M2C_UNK *func_00000704(void);",
+  "func_0000090C": "char *func_0000090C(const char *s, char c) LIBSYM_strrchr;",
+  "func_00000954": "s32 func_00000954(const char *s) LIBSYM_strlen;",
+  "func_00000B4C": "u8 *func_00000B4C(u8 *arg0, u8 *arg1) LIBSYM_strcpy;",
+  "func_00000BD0": "char *func_00000BD0(const char *s, char c) LIBSYM_strchr;",
+  "func_00000C48": "u8 *func_00000C48(u8 *arg0, u8 *arg1);",
+  "http_toupper_ext": "char http_toupper_ext(char c) __asm__(\"func_000006C4\");",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceParseHttpStatusLine": "int sceParseHttpStatusLine(const SceUChar8 *status_line, SceSize line_len, SceInt32 *http_major_ver, SceInt32 *http_minor_ver, SceInt32 *response_code, const SceUChar8 **reason_phrase, SceSize *phrase_len);",
+  "strncmp_uc": "int strncmp_uc(const char *s, const char *t, SceSize n);"
+ },
+ "types": {
+  "000_dwarf": "/* devkit 0.6.0 DWARF (tools/dwarf_types.py) */\n\n\ntypedef unsigned char SceUChar8;\n\ntypedef int SceInt32;\n\ntypedef unsigned char SceUChar;\n\ntypedef unsigned int SceUInt32;",
+  "0_libsym_strchr": "#if FW_VERSION == 100 || FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 151 || FW_VERSION == 152 || FW_VERSION == 201 || FW_VERSION == 260\n#define LIBSYM_strchr __asm__(\"strchr\")\n#else\n#define LIBSYM_strchr\n#endif",
+  "0_libsym_strcpy": "#if FW_VERSION == 152 || FW_VERSION == 201 || FW_VERSION == 260 || FW_VERSION == 271\n#define LIBSYM_strcpy __asm__(\"strcpy\")\n#else\n#define LIBSYM_strcpy\n#endif",
+  "0_libsym_strlen": "#if FW_VERSION == 100 || FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 151 || FW_VERSION == 152 || FW_VERSION == 201 || FW_VERSION == 260\n#define LIBSYM_strlen __asm__(\"strlen\")\n#else\n#define LIBSYM_strlen\n#endif",
+  "0_libsym_strrchr": "#if FW_VERSION == 100 || FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 151 || FW_VERSION == 152 || FW_VERSION == 201 || FW_VERSION == 260\n#define LIBSYM_strrchr __asm__(\"strrchr\")\n#else\n#define LIBSYM_strrchr\n#endif",
+  "hand_func_0000044C": "#define HTTP_ISDIGIT(c) (((const u8 *)&D_00000C41)[(u8)(c)] & 4)"
+ },
+ "vars": {
+  "D_00000C41": "extern M2C_UNK D_00000C41;",
+  "D_00000D60": "extern const char D_00000D60[]; /* _ctype_ */",
+  "D_00000D61": "extern M2C_UNK D_00000D61;"
+ }
+}

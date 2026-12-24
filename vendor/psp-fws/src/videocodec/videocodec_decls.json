@@ -1,0 +1,19 @@
+{
+ "funcs": {
+  "func_00000D48": "void func_00000D48(void *arg0, s32 arg1);",
+  "func_00000EB4": "void func_00000EB4(struct Unk_func_00000EB4_0 *arg0, s32 arg1);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelDcacheInvalidateRange": "s32 sceKernelDcacheInvalidateRange(void *, u32);",
+  "sceMeMemory_driver_5AD660FA": "s32 sceMeMemory_driver_5AD660FA(u32 a);",
+  "sceMePowerControlAvcPower": "M2C_UNK sceMePowerControlAvcPower(M2C_UNK);",
+  "sceMePowerControlDmacplusClock": "M2C_UNK sceMePowerControlDmacplusClock(M2C_UNK);",
+  "sceMeWrapper_driver_5AD660FA": "s32 sceMeWrapper_driver_5AD660FA(u32 a);",
+  "sceVideocodecEndEntry": "s32 sceVideocodecEndEntry(void);",
+  "sceVideocodecStartEntry": "s32 sceVideocodecStartEntry(void);"
+ },
+ "types": {
+  "Unk_func_00000EB4_0": "struct Unk_func_00000EB4_0 {\n    u8 pad0[0x10];\n    struct Unk_func_00000EB4_temp_s1 *unk10;\n    u8 pad14[0x18];\n    void *unk2C;\n    void *unk30;\n    u8 pad34[0x4];\n    void *unk38;\n};",
+  "Unk_func_00000EB4_temp_s1": "struct Unk_func_00000EB4_temp_s1 {\n    u8 pad0[0x20];\n    s32 unk20;\n};"
+ },
+ "vars": {}
+}

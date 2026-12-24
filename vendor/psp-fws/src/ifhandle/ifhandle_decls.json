@@ -1,0 +1,47 @@
+{
+ "funcs": {
+  "func_00001330": "s32 func_00001330(void);",
+  "func_000018BC": "s32 func_000018BC(void);",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelCpuResumeIntr": "#if FW_VERSION < 150\ns32 sceKernelCpuResumeIntr(s32);\n#else\nvoid sceKernelCpuResumeIntr(s32);\n#endif",
+  "sceKernelCpuSuspendIntr": "s32 sceKernelCpuSuspendIntr(void);",
+  "sceKernelCreateVpl": "s32 sceKernelCreateVpl(void *, s32, u32, u32, void *);",
+  "sceKernelDeleteVpl": "s32 sceKernelDeleteVpl(s32);",
+  "sceKernelPollSema": "M2C_UNK sceKernelPollSema();",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(s32, s32);",
+  "sceNetGetIfhandleOpt": "s32 sceNetGetIfhandleOpt(struct Unk_sceNetIfhandle_driver_D5AD6DEA_0 *arg0);",
+  "sceNetIfPrepend": "void sceNetIfPrepend(struct Unk_sceNetIfhandle_driver_16246B99_0 *arg0, struct Unk_sceNetIfhandle_driver_16246B99_1 *arg1);",
+  "sceNetIfhandle_driver_0542835F": "s32 sceNetIfhandle_driver_0542835F(s32 a0, s32 a1, s32 a2);",
+  "sceNetIfhandle_driver_0C391E9F": "s32 sceNetIfhandle_driver_0C391E9F(s32 arg0, u32 arg1);",
+  "sceNetIfhandle_driver_0FB8AE0D": "void sceNetIfhandle_driver_0FB8AE0D(void);",
+  "sceNetIfhandle_driver_29ED84C5": "s32 sceNetIfhandle_driver_29ED84C5(void);",
+  "sceNetIfhandle_driver_62B20015": "s32 sceNetIfhandle_driver_62B20015(s32 arg0, s32 arg1, s32 arg2, s32 arg3);",
+  "sceNetSendIfEvent": "void sceNetSendIfEvent(void **arg0, s32 arg1, s32 arg2);",
+  "sceNetSetIfhandleOpt": "s32 sceNetSetIfhandleOpt(struct Unk_sceNetIfhandle_driver_C6D14282_0 *arg0, s32 arg1);"
+ },
+ "types": {
+  "Unk_sceNetIfhandle_driver_16246B99_0": "struct Unk_sceNetIfhandle_driver_16246B99_0 {\n    u8 pad0[0x18];\n    void * unk18;\n    void * unk1C;\n    s32 unk20;\n};",
+  "Unk_sceNetIfhandle_driver_16246B99_1": "struct Unk_sceNetIfhandle_driver_16246B99_1 {\n    u8 pad0[0x4];\n    void * unk4;\n};",
+  "Unk_sceNetIfhandle_driver_C6D14282_0": "struct Unk_sceNetIfhandle_driver_C6D14282_0 {\n    u8 pad0[0x4];\n    s32 unk4;\n};",
+  "Unk_sceNetIfhandle_driver_D5AD6DEA_0": "struct Unk_sceNetIfhandle_driver_D5AD6DEA_0 {\n    u8 pad0[0x4];\n    s32 unk4;\n};"
+ },
+ "vars": {
+  "D_000034E8": "extern s32 D_000034E8;",
+  "D_000034EC": "extern s32 D_000034EC;",
+  "D_00003504": "extern s32 D_00003504;",
+  "D_00003508": "extern s32 D_00003508;",
+  "D_0000350C": "extern s32 D_0000350C;",
+  "D_00003510": "extern s32 D_00003510;",
+  "D_00003548": "extern s32 D_00003548;",
+  "D_0000354C": "extern s32 D_0000354C;",
+  "D_00003550": "extern s32 D_00003550;",
+  "D_00003554": "extern s32 D_00003554;",
+  "D_00003B28": "extern s32 D_00003B28;",
+  "D_00003B2C": "extern s32 D_00003B2C;",
+  "D_000043C8": "extern s32 D_000043C8;",
+  "D_000043CC": "extern s32 D_000043CC;",
+  "D_000043D0": "extern s32 D_000043D0;",
+  "D_000043D4": "extern s32 D_000043D4;"
+ }
+}

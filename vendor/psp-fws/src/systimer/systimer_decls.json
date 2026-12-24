@@ -1,0 +1,26 @@
+{
+ "funcs": {
+  "_sceSTimerGetCount": "s32 _sceSTimerGetCount(SceSTimerInfo *timer);",
+  "_sceSTimerStopCount": "void _sceSTimerStopCount(SceSTimerInfo *timer);",
+  "func_00000128": "void func_00000128(SceSTimerInfo *timer);",
+  "resumeSTimer": "s32 resumeSTimer(void);",
+  "sceKernelCpuResumeIntr": "s32 sceKernelCpuResumeIntr(s32);",
+  "sceKernelCpuSuspendIntr": "s32 sceKernelCpuSuspendIntr(void);",
+  "sceKernelDisableIntr": "s32 sceKernelDisableIntr(s32);",
+  "sceKernelEnableIntr": "s32 sceKernelEnableIntr(s32);",
+  "sceKernelIsIntrContext": "s32 sceKernelIsIntrContext(void);",
+  "sceKernelRegisterIntrHandler": "s32 sceKernelRegisterIntrHandler(s32 intno, s32 no, void *handler, void *arg, void *opt);",
+  "sceKernelRegisterResumeHandler": "s32 sceKernelRegisterResumeHandler(s32 no, void *func, s32 num);",
+  "sceKernelRegisterSuspendHandler": "s32 sceKernelRegisterSuspendHandler(s32 no, void *func, s32 num);",
+  "suspendSTimer": "s32 suspendSTimer(void);",
+  "systimerhandler": "s32 systimerhandler(s32 arg0, SceSTimerInfo *timer, s32 arg2);"
+ },
+ "types": {
+  "SceSTimerInfo": "typedef struct {\n    volatile u32 timerData;\n    volatile u32 baseTime;\n    volatile s32 prsclNumerator;\n    volatile s32 prsclDenominator;\n    volatile s32 rsrv[60];\n    volatile u32 nowData;\n} SceHwTimer;\ntypedef s32 (*SceSTimerCb)(s32, s32, s32, s32);\ntypedef struct {\n    SceHwTimer *regadr;\n    s32 intrcode;\n    s32 timid;\n    u32 prev_tmcy;\n    u32 prev_icnt;\n    SceSTimerCb cb;\n    u32 totalcount;\n    void *common;\n} SceSTimerInfo;\ntypedef struct {\n    SceSTimerInfo SYSTMR[4];\n    u32 nextid;\n} SceSTimerCB;",
+  "SceSTimerReg": "typedef struct {\n    u32 Control;\n    u32 N;\n    s32 M;\n} SceSTimerReg;"
+ },
+ "vars": {
+  "STimerRegSave": "extern SceSTimerReg STimerRegSave[4];",
+  "g_timerCB": "extern SceSTimerCB g_timerCB;"
+ }
+}

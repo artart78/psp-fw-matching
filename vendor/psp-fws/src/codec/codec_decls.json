@@ -1,0 +1,44 @@
+{
+ "funcs": {
+  "func_0000004C": "M2C_UNK func_0000004C(M2C_UNK, M2C_UNK);",
+  "func_00000094": "void func_00000094(s32 arg0);",
+  "func_000000E0": "void func_000000E0(void);",
+  "func_000000E4": "void func_000000E4(void);",
+  "func_00000130": "void func_00000130(void);",
+  "func_0000017C": "s32 func_0000017C(void);",
+  "func_000002A8": "M2C_UNK func_000002A8(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);",
+  "func_00000924": "s32 func_00000924(s32, s32, s32, s32);",
+  "func_00000CF8": "s32 func_00000CF8(void);",
+  "func_00000E60": "s32 func_00000E60(void);",
+  "sceCodecAudioClkoutClkDisable": "s32 sceCodecAudioClkoutClkDisable(void);",
+  "sceCodecInputDisable": "s32 sceCodecInputDisable(void);",
+  "sceCodecOutputDisable": "s32 sceCodecOutputDisable(void);",
+  "sceCodecOutputEnable": "s32 sceCodecOutputEnable(s32 hp, s32 sp);",
+  "sceCodecSetHeadphoneVolume": "s32 sceCodecSetHeadphoneVolume(s32);",
+  "sceCodecSetSpeakerVolume": "s32 sceCodecSetSpeakerVolume(s32 vol);",
+  "sceCodec_driver_4515AE04": "s32 sceCodec_driver_4515AE04(u32 arg0);",
+  "sceCodec_driver_56494D70": "s32 sceCodec_driver_56494D70(u32 a, u32 b, u32 c);",
+  "sceGpioPortClear": "M2C_UNK sceGpioPortClear(M2C_UNK);",
+  "sceGpioPortSet": "M2C_UNK sceGpioPortSet(M2C_UNK);",
+  "sceGpioSetPortMode": "M2C_UNK sceGpioSetPortMode(M2C_UNK, M2C_UNK);",
+  "sceKernelDelayThread": "s32 sceKernelDelayThread(u32);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(SceUID id);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(SceUID id, s32 signal);",
+  "sceKernelSm1ReferOperations": "KDebugUnkIf *sceKernelSm1ReferOperations(void);",
+  "sceKernelUnregisterSysEventHandler": "s32 sceKernelUnregisterSysEventHandler(void *handler);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(SceUID id, s32 signal, u32 *timeout);",
+  "sceSysregAudioClkoutClkDisable": "s32 sceSysregAudioClkoutClkDisable();",
+  "sceSysregGetTachyonVersion": "s32 sceSysregGetTachyonVersion();"
+ },
+ "types": {
+  "SceCodec": "typedef struct {\n    SceUID sema; /* 0x0 */\n    s16 regs[43]; /* 0x4: WM8750 register shadow */\n    s8 unk5A;\n    s8 unk5B;\n    s8 unk5C;\n    s8 unk5D;\n    u16 flags5E; /* 0x5E */\n} SceCodec;\ntypedef char chk_SceCodec[(sizeof(SceCodec) == 0x60) ? 1 : -1];",
+  "hand_func_00000CF8": "typedef struct {\n    s32 unk0[4];\n    s32 (*unk10)(void);\n    s32 unk14;\n    s32 (*unk18)(void);\n} KDebugUnkIf;"
+ },
+ "vars": {
+  "D_0000108C": "extern char D_0000108C[];",
+  "D_000011F0": "extern s8 D_000011F0[];",
+  "D_00001230": "extern u8 D_00001230[];",
+  "D_00001234": "extern s32 D_00001234;",
+  "D_00001280": "extern SceCodec D_00001280;"
+ }
+}

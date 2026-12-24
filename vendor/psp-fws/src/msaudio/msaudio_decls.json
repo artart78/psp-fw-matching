@@ -1,0 +1,53 @@
+{
+ "funcs": {
+  "Kprintf": "s32 Kprintf(const char *fmt, ...);",
+  "func_00000000": "s32 func_00000000(s32);",
+  "func_00000194": "s32 func_00000194(M2C_UNK);",
+  "func_00000234": "s32 func_00000234(s32 arg0, M2C_UNK arg1);",
+  "func_000002D8": "s32 func_000002D8(void *arg0);",
+  "func_0000035C": "s32 func_0000035C(s32 *arg0);",
+  "func_000003A4": "s32 func_000003A4(s32 *arg0);",
+  "func_00000424": "s32 func_00000424(s32 *arg0);",
+  "func_00000570": "s32 func_00000570(struct Unk_func_00000570_0 *arg0, struct Unk_func_00000570_1 *arg1);",
+  "func_00000B38": "s32 func_00000B38(s32 arg0, s32 arg1, s32 arg2, s32 arg3);",
+  "func_00001908": "s32 func_00001908(struct Unk_func_00001908_0 *arg0);",
+  "func_0000198C": "s32 func_0000198C(s32 *arg0);",
+  "func_000019D4": "s32 func_000019D4(s32 *arg0);",
+  "func_00001A2C": "s32 func_00001A2C(s32 *arg0);",
+  "func_00001B78": "s32 func_00001B78(s32);",
+  "func_000026B0": "s32 func_000026B0(struct Unk_func_000026B0_0 *arg0);",
+  "func_00002700": "s32 func_00002700(void *arg0);",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(s32);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(s32, s32);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(s32, s32, void *);",
+  "sceMSAudioCalculateICVn": "s32 sceMSAudioCalculateICVn(void);",
+  "sceMSAudioEnd": "M2C_UNK sceMSAudioEnd();",
+  "sceMSAudioEndFringe": "s32 sceMSAudioEndFringe(void);",
+  "sceMSAudioEndTrack": "s32 sceMSAudioEndTrack(u32 arg0);",
+  "sceMSAudioGetMediaType": "s32 sceMSAudioGetMediaType(void);",
+  "sceMgrAllocKeyReg": "s32 sceMgrAllocKeyReg(M2C_UNK);",
+  "sceMgrDecryptKc": "s32 sceMgrDecryptKc(s32, s32, s32);",
+  "sceMgrFreeKeyReg": "M2C_UNK sceMgrFreeKeyReg(s32);",
+  "sceMgrGenerateKb": "s32 sceMgrGenerateKb(s32, M2C_UNK *, M2C_UNK *, s32);",
+  "sceMgrGenerateMACWithKbCBC": "s32 sceMgrGenerateMACWithKbCBC(s32, s32, M2C_UNK, s32, s32);"
+ },
+ "types": {
+  "D_00006B80_s": "struct D_00006B80_s {\n    u8 pad0[0x138];\n    volatile u32 unk138;\n    u8 pad13C[0x198];\n    volatile s32 unk2D4;\n};",
+  "Unk_func_00000570_0": "struct Unk_func_00000570_0 {\n    s32 unk0;\n    s32 unk4;\n    s32 unk8;\n    s32 unkC;\n};",
+  "Unk_func_00000570_1": "struct Unk_func_00000570_1 {\n    u8 pad0[0x14];\n    u8 unk14;\n    u8 unk15;\n    u8 pad16[0x12];\n    s32 unk28;\n    s32 unk2C;\n    s32 unk30;\n    s32 unk34;\n};",
+  "Unk_func_00001908_0": "struct Unk_func_00001908_0 {\n    u8 pad0[0xFFC];\n    u8 unkFFC;\n};",
+  "Unk_func_00001908_temp_v0": "struct Unk_func_00001908_temp_v0 {\n    u8 pad0[0x1];\n    u8 unk1;\n    u8 unk2;\n    u8 unk3;\n};",
+  "Unk_func_000026B0_0": "struct Unk_func_000026B0_0 {\n    u8 pad0[0x2D];\n    u8 unk2D;\n    u8 pad2E[0x16];\n    s32 unk44;\n    s32 unk48;\n};"
+ },
+ "vars": {
+  "D_00003088": "extern s32 D_00003088;",
+  "D_000069C8": "extern M2C_UNK D_000069C8;",
+  "D_00006A60": "extern M2C_UNK D_00006A60;",
+  "D_00006B80": "extern struct D_00006B80_s D_00006B80;",
+  "D_00006CA0": "extern M2C_UNK D_00006CA0;",
+  "D_00006CC0": "extern s32 D_00006CC0;",
+  "D_00006DE0": "extern s32 D_00006DE0;"
+ }
+}

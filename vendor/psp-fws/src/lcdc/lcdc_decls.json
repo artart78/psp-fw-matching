@@ -1,0 +1,32 @@
+{
+ "funcs": {
+  "module_reboot_before": "s32 module_reboot_before(void);",
+  "module_start": "s32 module_start(void);",
+  "sceKernelCpuResumeIntr": "s32 sceKernelCpuResumeIntr(s32);",
+  "sceKernelCpuSuspendIntr": "s32 sceKernelCpuSuspendIntr(void);",
+  "sceKernelUnregisterSysEventHandler": "M2C_UNK sceKernelUnregisterSysEventHandler(M2C_UNK *);",
+  "sceLcdcDisable": "s32 sceLcdcDisable(void);",
+  "sceLcdcEnable": "s32 sceLcdcEnable(void);",
+  "sceLcdcEnd": "s32 sceLcdcEnd(void);",
+  "sceLcdcGetCyclesPerPixel": "s32 sceLcdcGetCyclesPerPixel(void);",
+  "sceLcdcInit": "s32 sceLcdcInit(void);",
+  "sceLcdcResume": "s32 sceLcdcResume(void);",
+  "sceLcdcSuspend": "s32 sceLcdcSuspend(void);",
+  "sceSysregLcdcClkDisable": "s32 sceSysregLcdcClkDisable(void);",
+  "sceSysregLcdcIoDisable": "s32 sceSysregLcdcIoDisable(void);",
+  "sceSysregLcdcIoEnable": "M2C_UNK sceSysregLcdcIoEnable();"
+ },
+ "types": {
+  "SceLcdc": "typedef struct {\n    s32 enabled;\n    u32 unk4;\n    u32 unk8;\n    u32 unkC;\n    u32 unk10;\n    union {\n        SceLcdcMode cur; /* 0x14 */\n        struct {\n                u32 unk14;\n                union {\n                    u32 w18;\n                    struct {\n                        u8 unk18;\n                        u8 unk19;\n                        u8 unk1A;\n                        u8 unk1B;\n                    };\n                };\n                u32 unk1C;\n                u32 unk20;\n                union {\n                    u32 w24;\n                    struct {\n                        u16 unk24;\n                        u16 unk26;\n                    };\n                };\n                union {\n                    u32 w28;\n                    struct {\n                        u16 unk28;\n                        u16 unk2A;\n                    };\n                };\n        };\n    };\n} SceLcdc;\ntypedef char chk_SceLcdc[(sizeof(SceLcdc) == 0x2C) ? 1 : -1];",
+  "SceLcdcMode": "typedef struct {\n    s32 mode; /* 0x0 */\n    union {\n        u16 clkSel; /* 0x4 */\n        struct {\n            u8 clkA;\n            u8 clkB;\n        };\n    };\n    u16 unk6; /* 0x6 */\n    u16 hTiming[3]; /* 0x8 */\n    u16 width; /* 0xE */\n    u16 vTiming[3]; /* 0x10 */\n    u16 height; /* 0x16 */\n} SceLcdcMode;"
+ },
+ "vars": {
+  "D_00000B90": "extern const SceLcdcMode D_00000B90[4];",
+  "D_00000C30": "extern s32 D_00000C30;",
+  "D_00000C70": "extern SceLcdc D_00000C70;",
+  "D_00000DA8": "extern s32 D_00000DA8;",
+  "D_00000EF0": "extern M2C_UNK D_00000EF0;",
+  "D_00000F30": "extern s32 D_00000F30;",
+  "D_00000F3C": "extern s32 D_00000F3C;"
+ }
+}

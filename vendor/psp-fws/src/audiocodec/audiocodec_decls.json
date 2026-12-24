@@ -1,0 +1,14 @@
+{
+ "funcs": {
+  "func_000007D4": "s32 func_000007D4(u32 *buf, s32 type);",
+  "func_000008B4": "s32 func_000008B4(u32 *buf, s32 type);",
+  "func_00000AF8": "s32 func_00000AF8(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceAudiocodecStartEntry": "s32 sceAudiocodecStartEntry(void);",
+  "sceMeWrapper_driver_C00D873B": "s32 sceMeWrapper_driver_C00D873B(s32 type, u32 *buf);"
+ },
+ "vars": {
+  "D_00000D1C": "extern const s32 D_00000D1C[][15];",
+  "D_00000D94": "extern const s32 D_00000D94[][4];"
+ }
+}

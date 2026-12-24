@@ -1,0 +1,37 @@
+{
+ "funcs": {
+  "func_00000000": "s32 func_00000000(void);",
+  "func_00000118": "s32 func_00000118(SceLed *led);",
+  "func_00000590": "s32 func_00000590(s32 arg0);",
+  "func_00000800": "s32 func_00000800(s32 arg0);",
+  "module_reboot_before": "s32 module_reboot_before(void);",
+  "module_start": "s32 module_start(void);",
+  "sceGpioPortClear": "s32 sceGpioPortClear(u32 mask);",
+  "sceGpioPortSet": "s32 sceGpioPortSet(u32 mask);",
+  "sceGpioSetPortMode": "M2C_UNK sceGpioSetPortMode(M2C_UNK, M2C_UNK);",
+  "sceKernelDisableSubIntr": "M2C_UNK sceKernelDisableSubIntr(M2C_UNK, M2C_UNK);",
+  "sceKernelEnableSubIntr": "M2C_UNK sceKernelEnableSubIntr(M2C_UNK, M2C_UNK);",
+  "sceKernelRegisterSubIntrHandler": "M2C_UNK sceKernelRegisterSubIntrHandler(M2C_UNK, M2C_UNK, M2C_UNK *, M2C_UNK);",
+  "sceKernelRegisterSysEventHandler": "M2C_UNK sceKernelRegisterSysEventHandler(M2C_UNK *);",
+  "sceKernelReleaseSubIntrHandler": "M2C_UNK sceKernelReleaseSubIntrHandler(M2C_UNK, M2C_UNK);",
+  "sceKernelUnregisterSysEventHandler": "M2C_UNK sceKernelUnregisterSysEventHandler(M2C_UNK *);",
+  "sceLedEnd": "s32 sceLedEnd(void);",
+  "sceLedInit": "s32 sceLedInit(void);",
+  "sceLedResume": "s32 sceLedResume(void);",
+  "sceLedSuspend": "s32 sceLedSuspend(void);",
+  "sceSysconCtrlLED": "M2C_UNK sceSysconCtrlLED(M2C_UNK, M2C_UNK);",
+  "sceSysconGetWlanPowerCtrl": "s32 sceSysconGetWlanPowerCtrl();"
+ },
+ "types": {
+  "SceLed": "typedef struct {\n    s32 mode;\n    s32 counter;\n    s32 onTime;\n    s32 offTime;\n    s32 blinkTime;\n    s32 endBlinkState;\n    s32 curLedMode;\n    s32 waitCount;\n    u8 *config;\n    u8 *savedConfig;\n    s32 index;\n    SceLedControlCmd controlCmds[4];\n} SceLed;\ntypedef char chk_SceLed[(sizeof(SceLed) == 0x4C) ? 1 : -1];",
+  "SceLedConfiguration": "typedef struct {\n    s32 unk0;\n    s32 onTime;\n    s32 offTime;\n    s32 blinkTime;\n    s32 endBlinkState;\n} SceLedConfiguration;",
+  "SceLedControlCmd": "typedef struct {\n    u8 *customLedCmd;\n    s32 numExecs;\n} SceLedControlCmd;"
+ },
+ "vars": {
+  "D_000008A0": "extern s32 D_000008A0;",
+  "D_000008E0": "extern SceLed D_000008E0[2];",
+  "D_00000B30": "extern s32 D_00000B30;",
+  "D_00000B80": "extern s32 D_00000B80;",
+  "D_00000BA0": "extern s32 D_00000BA0;"
+ }
+}

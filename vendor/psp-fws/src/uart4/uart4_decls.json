@@ -1,0 +1,36 @@
+{
+ "funcs": {
+  "func_00000000": "void func_00000000(Uart4Buf *b, s32 c);",
+  "func_00000088": "void func_00000088(s32 mode);",
+  "func_00000110": "void func_00000110(void);",
+  "func_00000154": "void func_00000154(void);",
+  "func_0000034C": "s32 func_0000034C(u8 *buf, s32 len);",
+  "func_00000398": "void func_00000398(void);",
+  "func_00000458": "s32 func_00000458(void);",
+  "func_00000480": "s32 func_00000480(void);",
+  "func_00000504": "void func_00000504(void);",
+  "module_bootstart": "s32 module_bootstart(void);",
+  "sceKernelCpuResumeIntr": "s32 sceKernelCpuResumeIntr(s32);",
+  "sceKernelCpuSuspendIntr": "s32 sceKernelCpuSuspendIntr(void);",
+  "sceKernelDebugEchoSet": "M2C_UNK sceKernelDebugEchoSet(M2C_UNK);",
+  "sceKernelRegisterDebugPutchar": "M2C_UNK sceKernelRegisterDebugPutchar(M2C_UNK *);",
+  "sceKernelRegisterDebugRead": "M2C_UNK sceKernelRegisterDebugRead(M2C_UNK *);",
+  "sceKernelRegisterDebugWrite": "M2C_UNK sceKernelRegisterDebugWrite(M2C_UNK *);",
+  "sceKernelRegisterResumeHandler": "s32 sceKernelRegisterResumeHandler(s32 reg, void *handler, void *param);",
+  "sceKernelRegisterSuspendHandler": "s32 sceKernelRegisterSuspendHandler(s32 reg, void *handler, void *param);",
+  "sceKernelUart4Init": "s32 sceKernelUart4Init(void);",
+  "sceKernelUart4PostChar": "s32 sceKernelUart4PostChar(s8 c);",
+  "sceKernelUart4ReceiveBytesFix": "s32 sceKernelUart4ReceiveBytesFix(s32 port, void *data, s32 len);",
+  "sceKernelUart4SendBytes": "s32 sceKernelUart4SendBytes(const char *buf, s32 len);",
+  "sceKernelUart4SendBytesFix": "s32 sceKernelUart4SendBytesFix(s32 port, const void *data, s32 len);",
+  "sceKernelUart4SendChar": "s32 sceKernelUart4SendChar(s8 c);",
+  "sceKernelUart4SendCharFix": "void sceKernelUart4SendCharFix(s8 arg0);",
+  "sceKernelUart4SetBps": "s32 sceKernelUart4SetBps(s32 bps);"
+ },
+ "types": {
+  "Uart4Buf": "typedef struct {\n    s16 port;\n    s16 pos;\n    u8 data[255];\n} Uart4Buf;"
+ },
+ "vars": {
+  "D_000007F0": "extern s32 D_000007F0;"
+ }
+}

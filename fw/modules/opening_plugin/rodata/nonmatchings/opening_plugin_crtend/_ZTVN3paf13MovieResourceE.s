@@ -1,0 +1,6 @@
+	.align 2
+	.globl _ZTVN3paf13MovieResourceE
+_ZTVN3paf13MovieResourceE:
+	.byte 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+	.word __executable_start + 0xf34
+	.word __executable_start + 0xf8c

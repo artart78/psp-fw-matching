@@ -1,0 +1,31 @@
+{
+ "funcs": {
+  "_sceChkregCheckRegion": "s32 _sceChkregCheckRegion(u32, u32);",
+  "_sceChkregLookupConsoleIdCertificate": "s32 _sceChkregLookupConsoleIdCertificate(void);",
+  "_sceChkregLookupUMDRegionCodeInfo": "s32 _sceChkregLookupUMDRegionCodeInfo(void);",
+  "_sceChkregVerifyConsoleIdCertificate": "s32 _sceChkregVerifyConsoleIdCertificate(void);",
+  "module_start": "s32 module_start(SceSize args, void *argp);",
+  "module_stop": "s32 module_stop(SceSize args, void *argp);",
+  "sceChkregCheckRegion": "s32 sceChkregCheckRegion(u32 umdMediaType, u32 regionId);",
+  "sceChkregGetPsCode": "s32 sceChkregGetPsCode(u8 *pPsCode);",
+  "sceIdStorageLookup": "s32 sceIdStorageLookup(u16, u32, void *, u32);",
+  "sceIdStorageReadLeaf": "s32 sceIdStorageReadLeaf(u16 key, void *buf);",
+  "sceKernelCreateSema": "s32 sceKernelCreateSema(void *, u32, s32, s32, void *);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(s32);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(s32, s32);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(s32, s32, u32 *);",
+  "sceUtilsBufferCopyWithRange": "s32 sceUtilsBufferCopyWithRange(void *, s32, void *, s32, s32);"
+ },
+ "types": {
+  "SceIdStorageUMDRegionCodeInfo": "typedef struct {\n    u32 regionCode;\n    u32 unk4;\n} SceIdStorageUMDRegionCodeInfo;"
+ },
+ "vars": {
+  "D_00000970": "extern SceIdStorageUMDRegionCodeInfo D_00000970[];",
+  "g_ConsoleIdCertificate": "extern u8 g_ConsoleIdCertificate[0xB8];",
+  "g_isConsoleIdCertificateObtained": "extern s32 g_isConsoleIdCertificateObtained;",
+  "g_isUMDRegionCodesObtained": "extern s32 g_isUMDRegionCodesObtained;",
+  "g_numUMDRegionCodeInfoEntries": "extern s32 g_numUMDRegionCodeInfoEntries;",
+  "g_pIdStorageUMDConfig": "extern u8 *g_pIdStorageUMDConfig;",
+  "g_semaId": "extern s32 g_semaId;"
+ }
+}

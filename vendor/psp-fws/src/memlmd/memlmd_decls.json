@@ -1,0 +1,32 @@
+{
+ "funcs": {
+  "func_0000006C": "s32 func_0000006C(s32, s32, s32, s32);",
+  "func_00000134": "s32 func_00000134(s32, s32, s32, s32);",
+  "func_00001218": "void func_00001218(s32 mask, s32 on);",
+  "func_00001270": "s32 func_00001270(void);",
+  "func_0000133C": "s32 func_0000133C(void);",
+  "func_000013C8": "s32 func_000013C8(s32 ev_id);",
+  "func_00001414": "s32 func_00001414(void);",
+  "func_0000145C": "s32 func_0000145C(void);",
+  "func_000015E8": "s32 func_000015E8(void *inbuf, SceSize insize, void *outbuf, s32 outsize, s32 cmd, s32 flag);",
+  "func_00001760": "s32 func_00001760(void *inbuf, SceSize insize, void *outbuf, s32 outsize, s32 cmd, s32 flag);",
+  "memlmd_6A811217": "void memlmd_6A811217(s32 arg0, s32 arg1, s32 arg2);",
+  "memlmd_7CF1CD3E": "void memlmd_7CF1CD3E(s32 arg0, s32 arg1, s32 arg2);",
+  "module_reboot_before": "void module_reboot_before(void);",
+  "module_start": "void module_start(void);",
+  "sceKernelPollSema": "s32 sceKernelPollSema(SceUID id, s32 signal);",
+  "sceKernelReleaseIntrHandler": "s32 sceKernelReleaseIntrHandler(s32);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(SceUID id, s32 signal);",
+  "sceKernelUnregisterSysEventHandler": "s32 sceKernelUnregisterSysEventHandler(void *);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(SceUID id, s32 signal, u32 *timeout);",
+  "sceUtilsGetLoadModuleABLength": "void sceUtilsGetLoadModuleABLength(s32 arg0, s32 arg1, s32 arg2);",
+  "sceUtilsGetLoadModuleABLengthByPolling": "void sceUtilsGetLoadModuleABLengthByPolling(s32 arg0, s32 arg1, s32 arg2);"
+ },
+ "types": {
+  "SceMemlmd": "typedef struct {\n    u32 unk0; /* busy */\n    SceUID sema;\n    SceUID evf;\n    s32 status;\n    s32 result;\n    s32 unk14;\n} SceMemlmd;"
+ },
+ "vars": {
+  "D_00002B44": "extern s32 D_00002B44;",
+  "D_0000305C": "extern SceMemlmd D_0000305C;"
+ }
+}

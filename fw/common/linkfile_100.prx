@@ -1,0 +1,113 @@
+/*
+ * Shared legacy (1.00) PRX linker script for completely decompiled PSP 1.00
+ * firmware modules, modeled on uofw/lib/linkfile.prx and GNU ld 2.14.
+ */
+OUTPUT_FORMAT("elf32-littlemips", "elf32-bigmips",
+	      "elf32-littlemips")
+OUTPUT_ARCH(mips:allegrex)
+ENTRY(module_start)
+PHDRS
+{
+  text PT_LOAD;
+  data PT_LOAD FLAGS(6);
+}
+SECTIONS
+{
+  PROVIDE (__executable_start = 0x0); . = 0x0;
+  .rel.init       : { *(.rel.init) }
+  .rel.text       : { *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*) }
+  .rel.fini       : { *(.rel.fini) }
+  .rel.sceStub.text   : { *(.rel.sceStub.text) *(SORT(.rel.sceStub.text.*)) }
+  .rel.lib.ent.top    : { *(.rel.lib.ent.top) }
+  .rel.lib.ent        : { *(.rel.lib.ent) }
+  .rel.lib.ent.btm    : { *(.rel.lib.ent.btm) }
+  .rel.lib.stub.top   : { *(.rel.lib.stub.top) }
+  .rel.lib.stub       : { *(.rel.lib.stub) }
+  .rel.lib.stub.btm   : { *(.rel.lib.stub.btm) }
+  .rel.rodata.sceModuleInfo   : { *(.rel.rodata.sceModuleInfo) }
+  .rel.rodata.sceResident     : { *(.rel.rodata.sceResident) }
+  .rel.rodata.sceNid          : { *(.rel.rodata.sceNid) }
+  .rel.rodata.sceVstub        : { *(.rel.rodata.sceVstub) *(SORT(.rel.rodata.sceVstub.*)) }
+  .rel.ctors      : { *(.rel.ctors) }
+  .rel.dtors      : { *(.rel.dtors) }
+  .rel.jcr        : { *(.rel.jcr) }
+  .rel.eh_frame   : { *(.rel.eh_frame) }
+  .rel.rodata     : { *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*) }
+  .rel.data       : { *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*) }
+  .rel.sdata      : { *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*) }
+  .rel.sbss       : { *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*) }
+  .rel.bss        : { *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*) }
+
+  .init           :
+  {
+    KEEP (*(.init))
+  } :text =0
+  .text           :
+  {
+    _ftext = . ;
+    *(.text .stub .text.* .gnu.linkonce.t.*)
+    *(.gnu.warning)
+  } :text =0
+  .fini           :
+  {
+    KEEP (*(.fini))
+  } :text =0
+  .sceStub.text     : { *(.sceStub.text) *(SORT(.sceStub.text.*)) } :text
+  PROVIDE (__etext = .);
+  PROVIDE (_etext = .);
+  PROVIDE (etext = .);
+  . = ALIGN(16);
+  .lib.ent.top    : { *(.lib.ent.top) } :text
+  .lib.ent        : { *(.lib.ent) } :text
+  .lib.ent.btm    : { *(.lib.ent.btm) } :text
+  .lib.stub.top   : { *(.lib.stub.top) } :text
+  .lib.stub       : { *(.lib.stub) } :text
+  .lib.stub.btm   : { *(.lib.stub.btm) } :text
+  .rodata.sceModuleInfo    : { *(.rodata.sceModuleInfo) } :text
+  .rodata.sceResident      : { *(.rodata.sceResident) } :text
+  .rodata.sceNid           : { KEEP (*(.rodata.sceNid)) KEEP (*(SORT(.rodata.sceNid.*))) } :text
+  .rodata.sceVstub         : { *(.rodata.sceVstub) *(SORT(.rodata.sceVstub.*)) } :text
+  .ctors          : { KEEP (*(.ctors)) } :text
+  .dtors          : { KEEP (*(.dtors)) } :text
+  .jcr            : { KEEP (*(.jcr)) } :text
+  .eh_frame       : { KEEP (*(.eh_frame)) } :text
+  .rodata         : { *(.rodata .rodata.* .gnu.linkonce.r.*) } :text
+
+  . = ALIGN(16);
+  .data           :
+  {
+    _fdata = . ;
+    *(.data .data.* .gnu.linkonce.d.*)
+    SORT(CONSTRUCTORS)
+  } :data
+  . = ALIGN(16);
+  _gp = . + 0x7ff0;
+  .sdata          :
+  {
+    *(.sdata .sdata.* .gnu.linkonce.s.*)
+  } :data
+  _edata = .;
+  PROVIDE (edata = .);
+  __bss_start = .;
+  _fbss = .;
+  .sbss           :
+  {
+    PROVIDE (__sbss_start = .);
+    PROVIDE (___sbss_start = .);
+    *(.dynsbss)
+    *(.sbss .sbss.* .gnu.linkonce.sb.*)
+    *(.scommon)
+    PROVIDE (__sbss_end = .);
+    PROVIDE (___sbss_end = .);
+  } :data
+  .bss            :
+  {
+   *(.dynbss)
+   *(.bss .bss.* .gnu.linkonce.b.*)
+   *(COMMON)
+  } :data
+  _end = .;
+  PROVIDE (end = .);
+  .comment       0 : { *(.comment) }
+  /DISCARD/ : { *(.pdr) *(.reginfo) *(.note.GNU-stack) *(.MIPS.abiflags) *(.stab) *(.stabstr) *(.debug_*) }
+}

@@ -1,0 +1,43 @@
+{
+ "funcs": {
+  "D_00003BEC": "#if FW_VERSION == 100\nM2C_UNK D_00003BEC();\n#endif",
+  "func_00000A9C": "s32 *func_00000A9C(void *arg0);",
+  "func_00001D28": "void *func_00001D28(const void *s, int c, int n) LIBSYM_memchr;",
+  "func_00001D60": "void *func_00001D60(void *dst, const void *src, s32 n);",
+  "func_00001DD4": "int func_00001DD4(const void *s1, const void *s2, int n) LIBSYM_memcmp;",
+  "func_00001E14": "u8 *func_00001E14(u8 *arg0, u8 *arg1, s32 arg2) LIBSYM_memcpy;",
+  "func_00001E48": "void *func_00001E48(void *s, int c, int n) LIBSYM_memset;",
+  "func_00001EB4": "void func_00001EB4(const void *src, void *dst, s32 n);",
+  "func_00001ED8": "void func_00001ED8(void *p, s32 n);",
+  "func_000020D4": "s32 func_000020D4(s32 arg0);",
+  "func_00002118": "void func_00002118(void);",
+  "func_000021C4": "void func_000021C4(void *arg0);",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelCreateVpl": "#if FW_VERSION == 100\ns32 sceKernelCreateVpl(void *, s32, u32, u32, void *);\n#endif",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(s32 id);",
+  "sceKernelDeleteVpl": "s32 sceKernelDeleteVpl(s32);",
+  "sceKernelFreeVpl": "s32 sceKernelFreeVpl(s32, void *);",
+  "sceNetAdhocDownloadInitServer": "s32 sceNetAdhocDownloadInitServer(s32 arg0);",
+  "sceNetAdhocMatchingDelete": "s32 sceNetAdhocMatchingDelete(s32 id);",
+  "sceNetAdhocSetSocketAlert": "s32 sceNetAdhocSetSocketAlert(s32 id, s32 flag);"
+ },
+ "types": {
+  "0_libsym_memchr": "#if FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 152\n#define LIBSYM_memchr __asm__(\"memchr\")\n#else\n#define LIBSYM_memchr\n#endif",
+  "0_libsym_memcmp": "#if FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150\n#define LIBSYM_memcmp __asm__(\"memcmp\")\n#else\n#define LIBSYM_memcmp\n#endif",
+  "0_libsym_memcpy": "#if FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 152\n#define LIBSYM_memcpy __asm__(\"memcpy\")\n#else\n#define LIBSYM_memcpy\n#endif",
+  "0_libsym_memset": "#if FW_VERSION == 102 || FW_VERSION == 103 || FW_VERSION == 150 || FW_VERSION == 152\n#define LIBSYM_memset __asm__(\"memset\")\n#else\n#define LIBSYM_memset\n#endif",
+  "SceDlCtx": "typedef struct {\n    s32 state;        /* 0x00 */\n    s32 unk4;\n    void *buf;        /* 0x08 */\n    s32 unkC;\n    s32 unk10;\n    s32 matchingId;   /* 0x14 */\n    s32 unk18;\n    s32 sock;         /* 0x1C */\n    s32 unk20;\n    u16 unk24;\n} SceDlCtx;"
+ },
+ "vars": {
+  "D_00002390": "extern s32 D_00002390;",
+  "D_00002394": "extern SceDlCtx *D_00002394;",
+  "D_000023C0": "extern s32 D_000023C0;",
+  "D_000023C4": "extern SceDlCtx *D_000023C4;",
+  "D_000023C8": "extern s32 D_000023C8;",
+  "D_000023FC": "extern s32 D_000023FC;",
+  "D_00002904": "extern s32 D_00002904;",
+  "D_00003D64": "extern void *D_00003D64;",
+  "D_00003D90": "extern s32 D_00003D90;"
+ }
+}

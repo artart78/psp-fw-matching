@@ -1,0 +1,33 @@
+{
+ "funcs": {
+  "func_000005DC": "s32 func_000005DC(s32 freq);",
+  "func_000006CC": "SceUID func_000006CC(const char *name, u32 attr, s32 init, s32 max, void *opt);",
+  "func_000006F4": "s32 func_000006F4(SceUID uid);",
+  "func_0000078C": "s32 func_0000078C(s32, s32, s32, s32);",
+  "sceAudioSRCChRelease": "s32 sceAudioSRCChRelease(void);",
+  "sceAudioSRCChReserve": "s32 sceAudioSRCChReserve(s32 samples, s32 freq, s32 channels);",
+  "sceAudioSRCOutputBlocking": "s32 sceAudioSRCOutputBlocking(s32 vol, void *buf);",
+  "sceAudioSetFrequency": "s32 sceAudioSetFrequency(s32 freq);",
+  "sceAudioSetVolumeOffset": "s32 sceAudioSetVolumeOffset(s32 off);",
+  "sceKernelAllocateFpl": "s32 sceKernelAllocateFpl(SceUID uid, void **data, u32 *timeout);",
+  "sceKernelCreateFpl": "SceUID sceKernelCreateFpl(const char *name, s32 part, u32 attr, u32 size, u32 blocks, void *opt);",
+  "sceKernelCreateSema": "SceUID sceKernelCreateSema(const char *name, u32 attr, s32 init, s32 max, void *opt);",
+  "sceKernelDeleteFpl": "s32 sceKernelDeleteFpl(SceUID uid);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(SceUID id);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(SceUID id, s32 signal);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(SceUID id, s32 signal, u32 *timeout);",
+  "scePEQ_ED13C3B5": "s32 scePEQ_ED13C3B5(void *peq, void *in, void *out);",
+  "scePEQ_F7EA0632": "s32 scePEQ_F7EA0632(void *buf, s32 a, s32 b);",
+  "scePEQ_FC45514B": "s32 scePEQ_FC45514B(void *buf, u32 a1, u32 a2, u32 a3, u32 a4, u32 a5);",
+  "sceVaudioChReserve": "s32 sceVaudioChReserve(s32 samples, s32 freq, s32 channels);",
+  "sceVaudioChReserveBuffering": "void sceVaudioChReserveBuffering(s32 arg0, s32 arg1, s32 arg2);",
+  "sceVaudio_driver_DCC18F25": "s32 sceVaudio_driver_DCC18F25(void);"
+ },
+ "types": {
+  "SceVaudio": "typedef struct {\n    SceUID fpl;\n    SceUID sema;\n    void *work;\n    u16 samples;\n    s8 changed;\n    u8 channels;\n    s8 effect;\n    u8 unk11;\n    u8 rateIdx;\n    u8 unk13;\n} SceVaudio;"
+ },
+ "vars": {
+  "D_00000990": "extern SceVaudio D_00000990;",
+  "D_00000D9C": "extern const u32 D_00000D9C[][4];"
+ }
+}

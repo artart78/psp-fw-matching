@@ -1,0 +1,4 @@
+	.align 2
+	.globl D_0000AEFC
+D_0000AEFC:
+	.byte 0x01, 0x12, 0x00, 0x12

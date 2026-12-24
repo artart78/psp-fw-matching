@@ -1,0 +1,31 @@
+{
+ "funcs": {
+  "Kprintf": "M2C_UNK Kprintf(M2C_UNK *, M2C_UNK *);",
+  "func_00001A40": "void func_00001A40(void);",
+  "func_00001BB0": "void func_00001BB0(void);",
+  "func_00001BE4": "void func_00001BE4(void);",
+  "memset": "M2C_UNK memset(M2C_UNK *, M2C_UNK, M2C_UNK);",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelSetEventFlag": "s32 sceKernelSetEventFlag(s32, u32);",
+  "sceKernelWaitEventFlag": "int sceKernelWaitEventFlag(int evid, u32 bits, u32 wait, u32 *outBits, u32 *timeout);",
+  "sceUsbbdClearFIFO": "int sceUsbbdClearFIFO(void *endp);",
+  "sceUsbbdRegister": "s32 sceUsbbdRegister(M2C_UNK *);",
+  "sceUsbbdReqCancelAll": "int sceUsbbdReqCancelAll(void *endp);",
+  "sceUsbbdUnregister": "s32 sceUsbbdUnregister(M2C_UNK *);"
+ },
+ "types": {},
+ "vars": {
+  "D_00002724": "extern s32 D_00002724;",
+  "D_000029A8": "extern s32 D_000029A8;",
+  "D_000029C8": "extern s32 D_000029C8;",
+  "D_000029F0": "extern s32 D_000029F0;",
+  "D_00002A70": "extern u8 *D_00002A70; /* SCSI inquiry data */",
+  "D_00002AB0": "extern s32 D_00002AB0;",
+  "D_00002AD8": "extern s32 D_00002AD8;",
+  "D_00002AE0": "extern s32 D_00002AE0;",
+  "D_00002BCC": "extern u8 D_00002BCC[];",
+  "D_00002BD8": "extern u8 D_00002BD8[];",
+  "D_00002BF0": "extern s32 D_00002BF0;"
+ }
+}

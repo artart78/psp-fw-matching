@@ -1,0 +1,65 @@
+PSP_BEGIN_EXPORTS
+
+PSP_EXPORT_START(syslib, 0x0000, 0x8000)
+PSP_EXPORT_FUNC_NID(module_start, 0xD632ACDB)
+PSP_EXPORT_VAR_NID(module_info, 0xF01D73A7)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(sceUtility_driver, 0x0000, 0x0001)
+PSP_EXPORT_FUNC_NID(sceUtilityInit, 0xF062AEA6)
+PSP_EXPORT_FUNC_NID(sceUtilityEnd, 0x20C68C34)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(sceUtility, 0x0000, 0x4001)
+PSP_EXPORT_FUNC_NID(sceUtilityGameSharingInitStart, 0xC492F751)
+PSP_EXPORT_FUNC_NID(sceUtilityGameSharingShutdownStart, 0xEFC6F80F)
+PSP_EXPORT_FUNC_NID(sceUtilityGameSharingUpdate, 0x7853182D)
+PSP_EXPORT_FUNC_NID(sceUtilityGameSharingGetStatus, 0x946963F3)
+PSP_EXPORT_FUNC_NID(sceUtilityNetconfInitStart, 0x4DB1E739)
+PSP_EXPORT_FUNC_NID(sceUtilityNetconfShutdownStart, 0xF88155F6)
+PSP_EXPORT_FUNC_NID(sceUtilityNetconfUpdate, 0x91E70E35)
+PSP_EXPORT_FUNC_NID(sceUtilityNetconfGetStatus, 0x6332AA39)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataInitStart, 0x50C4CD57)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataShutdownStart, 0x9790B33C)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataUpdate, 0xD4B95FFB)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataGetStatus, 0x8874DBE0)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataErrInitStart, 0x2995D020)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataErrShutdownStart, 0xB62A4061)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataErrUpdate, 0xED0FAD38)
+PSP_EXPORT_FUNC_NID(sceUtilitySavedataErrGetStatus, 0x88BC7406)
+PSP_EXPORT_FUNC_NID(sceUtilityMsgDialogInitStart, 0x2AD8E239)
+PSP_EXPORT_FUNC_NID(sceUtilityMsgDialogShutdownStart, 0x67AF3428)
+PSP_EXPORT_FUNC_NID(sceUtilityMsgDialogUpdate, 0x95FC253B)
+PSP_EXPORT_FUNC_NID(sceUtilityMsgDialogGetStatus, 0x9A1C91D7)
+PSP_EXPORT_FUNC_NID(sceUtilityOskInitStart, 0xF6269B82)
+PSP_EXPORT_FUNC_NID(sceUtilityOskShutdownStart, 0x3DFAEBA9)
+PSP_EXPORT_FUNC_NID(sceUtilityOskUpdate, 0x4B85C861)
+PSP_EXPORT_FUNC_NID(sceUtilityOskGetStatus, 0xF3F76017)
+PSP_EXPORT_FUNC_NID(sceUtilitySetSystemParamInt, 0x45C18506)
+PSP_EXPORT_FUNC_NID(sceUtilitySetSystemParamString, 0x41E30674)
+PSP_EXPORT_FUNC_NID(sceUtilityGetSystemParamInt, 0xA5DA2406)
+PSP_EXPORT_FUNC_NID(sceUtilityGetSystemParamString, 0x34B78343)
+PSP_EXPORT_FUNC_NID(sceUtilityCheckNetParam, 0x5EEE6548)
+PSP_EXPORT_FUNC_NID(sceUtilityGetNetParam, 0x434D4B3A)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(sceUtility_private, 0x0000, 0x4001)
+PSP_EXPORT_FUNC_NID(sceUtility_private_71269BEF, 0x71269BEF)
+PSP_EXPORT_FUNC_NID(sceUtility_private_B96C67EC, 0xB96C67EC)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogSetStatus, 0x680C0EA8)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogGetType, 0xB222E887)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogGetParam, 0x4F2206BC)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogGetSpeed, 0xE01FE32A)
+PSP_EXPORT_FUNC_NID(sceUtility_private_19461966, 0x19461966)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogSetThreadId, 0x6F923BD3)
+PSP_EXPORT_FUNC_NID(sceUtilityDialogLoadModule, 0xA5168A5D)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(sceUtility_netparam_internal, 0x0000, 0x4001)
+PSP_EXPORT_FUNC_NID(sceUtilityCreateNetParam, 0x072DEBF2)
+PSP_EXPORT_FUNC_NID(sceUtilityDeleteNetParam, 0x9CE50172)
+PSP_EXPORT_FUNC_NID(sceUtilityCopyNetParam, 0xFB0C4840)
+PSP_EXPORT_FUNC_NID(sceUtilitySetNetParam, 0xFC4516F3)
+PSP_EXPORT_END
+
+PSP_END_EXPORTS

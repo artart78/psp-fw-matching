@@ -1,0 +1,33 @@
+PSP_BEGIN_EXPORTS
+
+PSP_EXPORT_START(syslib, 0x0000, 0x8000)
+PSP_EXPORT_FUNC_NID(module_start, 0xD632ACDB)
+PSP_EXPORT_FUNC_NID(module_stop, 0xCEE8593C)
+PSP_EXPORT_VAR_NID(module_info, 0xF01D73A7)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(sceNetAdhocDownload, 0x0000, 0x0001)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadInitServer, 0xA21FEF45)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadCreateServer, 0x13DAB550)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadStartServer, 0x2B6FB0DA)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadReplySession, 0xF8FC359E)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadAbortReplySession, 0xC421875C)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadSend, 0xD0189004)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadAbortSend, 0xA70FDFBE)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadStopServer, 0xF76147B1)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadDeleteServer, 0x7A483F9E)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadTermServer, 0x117CA01A)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadInitClient, 0x3082F4E2)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadCreateClient, 0x57A51DD0)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadStartClient, 0x314ED31E)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadGetServerList, 0x22C2BCC6)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadRequestSession, 0x4E6029F1)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadAbortRequestSession, 0x8A5500E0)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadRecv, 0x8846D2B0)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadAbortRecv, 0x1AD5CC88)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadStopClient, 0x469F6B83)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadDeleteClient, 0x378D4311)
+PSP_EXPORT_FUNC_NID(sceNetAdhocDownloadTermClient, 0xBF1433F0)
+PSP_EXPORT_END
+
+PSP_END_EXPORTS

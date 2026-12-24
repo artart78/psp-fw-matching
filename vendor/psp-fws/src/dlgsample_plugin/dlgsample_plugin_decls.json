@@ -1,0 +1,45 @@
+{
+ "funcs": {
+  "_ZN3paf4View12SetInterfaceEiPv": "s32 _ZN3paf4View12SetInterfaceEiPv(s32 view, s32 id, void *iface);",
+  "_ZN3paf4View15SetEventHandlerEPKNS_18EventFunctionEntryE": "s32 _ZN3paf4View15SetEventHandlerEPKNS_18EventFunctionEntryE(s32 view, const void *entries);",
+  "func_00000000": "M2C_UNK func_00000000();",
+  "func_00000024": "void func_00000024(void);",
+  "func_000000AC": "void func_000000AC(void);",
+  "func_0000015C": "void func_0000015C(void);",
+  "func_0000018C": "void func_0000018C(void);",
+  "func_00000200": "void func_00000200(void);",
+  "func_00000230": "u8 func_00000230(void);",
+  "func_0000023C": "void func_0000023C(paf::View *view);",
+  "func_00000290": "void func_00000290(void);",
+  "func_00000298": "void func_00000298(void);",
+  "func_000002A0": "void func_000002A0(s32 arg0);",
+  "func_000002C4": "void func_000002C4(void **p);",
+  "func_000002F4": "void func_000002F4(void);",
+  "func_0000034C": "M2C_UNK func_0000034C();",
+  "module_start": "s32 module_start(s32 arg0, s32 *arg1);",
+  "module_stop": "s32 module_stop(void);",
+  "sce_paf_private_free2": "void sce_paf_private_free2(void *p);"
+ },
+ "types": {
+  "0_cxx_calls": "#ifdef __cplusplus\nextern \"C++\" {\nnamespace vsh {\n    int ShowButtonNavigation_Back(bool);\n}\n}\nenum Locale {};\nextern \"C++\" {\nnamespace vsh {\n    int GetString_Back(Locale);\n}\n}\nextern \"C++\" {\nnamespace vsh {\n    RetByValue SetButtonNavigationString_Back(wchar_t const*);\n}\n}\n#endif",
+  "hand_func_000002F4": "typedef void (*func_ptr)(void);"
+ },
+ "vars": {
+  "D_000004B8": "extern func_ptr D_000004B8[];",
+  "D_000004C4": "extern void *D_000004C4[]; /* __JCR_LIST__ */",
+  "D_000004C8": "extern char D_000004C8[]; /* __EH_FRAME_BEGIN__ */",
+  "D_000004CC": "extern s32 D_000004CC;",
+  "D_000004E4": "extern func_ptr *D_000004E4; /* crtstuff p = __DTOR_LIST__ + 1 */",
+  "D_000004E8": "extern s32 D_000004E8[]; /* event handler table */",
+  "D_00000500": "extern s32 D_00000500[]; /* interface */",
+  "D_0000050C": "extern s32 D_0000050C;",
+  "D_00000520": "extern u8 D_00000520; /* crtstuff completed */",
+  "D_00000524": "extern char D_00000524[]; /* crtstuff frame_dummy object */",
+  "D_0000053C": "extern s32 D_0000053C;",
+  "D_00000540": "extern u8 D_00000540;",
+  "_Jv_RegisterClasses": "extern void _Jv_RegisterClasses(void *) __attribute__((weak));",
+  "_ZNSbIwSt11char_traitsIwESaIwEE4_Rep20_S_empty_rep_storageE": "extern char _ZNSbIwSt11char_traitsIwESaIwEE4_Rep20_S_empty_rep_storageE[] __attribute__((weak));",
+  "__deregister_frame_info": "extern void __deregister_frame_info(const void *begin) __attribute__((weak));",
+  "__register_frame_info": "extern void __register_frame_info(const void *begin, void *object) __attribute__((weak));"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "funcs": {
+  "LoadExecForKernel_2AC9954B": "s32 LoadExecForKernel_2AC9954B(s32);",
+  "LoadExecForKernel_6D8D3A3A": "void LoadExecForKernel_6D8D3A3A(s32 arg0, s32 arg1);",
+  "LoadExecForUser_2AC9954B": "s32 LoadExecForUser_2AC9954B(s32);",
+  "LoadExecForUser_D1FB50DC": "s32 LoadExecForUser_D1FB50DC(s32);",
+  "func_000017D8": "s32 func_000017D8(void);",
+  "func_00001934": "s32 func_00001934(s32 apiType, const char *file, void *param, s32 flags);",
+  "func_00001A98": "s32 func_00001A98(void);",
+  "func_00001B64": "s32 func_00001B64(s32 apiType, s32 size, void *buf, void *param, s32 flags);",
+  "func_00001C70": "void func_00001C70(s32 arg0);",
+  "func_00001D6C": "s32 func_00001D6C(s32, s32, s32, s32, s32);",
+  "func_00001FA8": "s32 func_00001FA8(s32, s32, s32, s32);",
+  "func_00002190": "s32 func_00002190(s32, s32, s32, s32, s32);",
+  "func_00002288": "s32 func_00002288(s32, s32);",
+  "module_bootstart": "s32 module_bootstart(void);",
+  "sceKernelExitGame": "s32 sceKernelExitGame(void);",
+  "sceKernelExitVSHKernel": "void sceKernelExitVSHKernel(s32 arg0);",
+  "sceKernelIsToolMode": "s32 sceKernelIsToolMode();",
+  "sceKernelLoadExecBufferVSHPlain": "void sceKernelLoadExecBufferVSHPlain(s32 arg0, s32 arg1, s32 arg2);",
+  "sceKernelLoadExecBufferVSHUsbWlan": "void sceKernelLoadExecBufferVSHUsbWlan(s32 arg0, s32 arg1, s32 arg2);",
+  "sceKernelLoadExecBufferVSHUsbWlanDebug": "s32 sceKernelLoadExecBufferVSHUsbWlanDebug(s32 arg0, s32 arg1, s32 arg2);",
+  "sceKernelLoadExecVSHDisc": "void sceKernelLoadExecVSHDisc(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHDiscDebug": "s32 sceKernelLoadExecVSHDiscDebug(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHDiscUpdater": "void sceKernelLoadExecVSHDiscUpdater(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHFromHost": "void sceKernelLoadExecVSHFromHost(s32 arg0, s32 arg1, s32 arg2);",
+  "sceKernelLoadExecVSHMs1": "void sceKernelLoadExecVSHMs1(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHMs2": "void sceKernelLoadExecVSHMs2(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHMs3": "void sceKernelLoadExecVSHMs3(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHMs4": "void sceKernelLoadExecVSHMs4(s32 arg0, s32 arg1);",
+  "sceKernelLoadExecVSHMs5": "void sceKernelLoadExecVSHMs5(s32 arg0, s32 arg1);",
+  "sceKernelReboot": "void sceKernelReboot(void);",
+  "sceKernelRegisterExitCallback": "s32 sceKernelRegisterExitCallback(s32 arg0);",
+  "sceKernelSetRebootKernel": "s32 sceKernelSetRebootKernel(void *func);"
+ },
+ "types": {
+  "LoadExecArg": "typedef struct {\n    void *argp;\n    u32 size;\n    u16 type;\n    u16 unkA;\n    u32 unkC[4];\n} LoadExecArg; /* 1.00 reboot argument entry (0x1C) */",
+  "zz_upalign64": "#define UPALIGN64(x) (((x) + 63) & ~63)"
+ },
+ "vars": {
+  "D_00002E78": "extern char D_00002E78[];",
+  "D_00002EA4": "extern char D_00002EA4[];",
+  "D_00002ED4": "extern char D_00002ED4[];",
+  "D_00002F20": "extern char D_00002F20[];",
+  "D_00002F50": "extern char D_00002F50[];",
+  "D_00003060": "extern s32 D_00003060;",
+  "D_00003264": "extern char D_00003264[];",
+  "D_000101E0": "extern s32 D_000101E0[];",
+  "D_000101E4": "extern s32 D_000101E4;"
+ }
+}

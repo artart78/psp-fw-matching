@@ -1,0 +1,37 @@
+{
+ "funcs": {
+  "func_00000000": "M2C_UNK func_00000000();",
+  "func_0000018C": "void func_0000018C(s32 init, s32 prio);",
+  "func_000002BC": "void func_000002BC(void);",
+  "func_000002DC": "void func_000002DC(void);",
+  "func_00000354": "M2C_UNK func_00000354();",
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelCreateFpl": "SceUID sceKernelCreateFpl(const char *name, s32 part, u32 attr, u32 size, u32 blocks, void *opt);",
+  "sceKernelDeleteFpl": "s32 sceKernelDeleteFpl(SceUID uid);",
+  "sceKernelFreeFpl": "s32 sceKernelFreeFpl(SceUID uid, void *data);",
+  "sceKernelQueryMemoryInfo": "s32 sceKernelQueryMemoryInfo(u32 address, SceUID *partitionid, SceUID *memblockid);",
+  "sceKernelTryAllocateFpl": "s32 sceKernelTryAllocateFpl(SceUID uid, void **data);"
+ },
+ "types": {
+  "HEAP_SIZES": "#if FW_VERSION < 250\n#define HEAP1_SIZE 0x220000\n#define HEAP2_SIZE 0x20000\n#elif FW_VERSION < 271\n#define HEAP1_SIZE 0x240000\n#define HEAP2_SIZE 0x20000\n#else\n#define HEAP1_SIZE 0x230000\n#define HEAP2_SIZE 0x30000\n#endif",
+  "hand_func_000002FC": "typedef void (*func_ptr)(void);"
+ },
+ "vars": {
+  "D_00000478": "extern func_ptr D_00000478[];",
+  "D_00000488": "extern void *D_00000488[]; /* __JCR_LIST__ */",
+  "D_0000048C": "extern char D_0000048C[]; /* __EH_FRAME_BEGIN__ */",
+  "D_000004C4": "extern func_ptr *D_000004C4; /* crtstuff p = __DTOR_LIST__ + 1 */",
+  "D_000004D8": "extern u32 D_000004D8; /* heap 1 size */",
+  "D_000004DC": "extern u32 D_000004DC; /* heap 2 size */",
+  "D_000004E0": "extern _Bool D_000004E0; /* crtstuff completed */",
+  "D_000004E4": "extern char D_000004E4[]; /* crtstuff frame_dummy object */",
+  "D_00000500": "extern void *D_00000500; /* heap 1 */",
+  "D_00000504": "extern void *D_00000504; /* heap 2 */",
+  "_Jv_RegisterClasses": "extern void _Jv_RegisterClasses(void *) __attribute__((weak));",
+  "__deregister_frame_info": "extern void __deregister_frame_info(const void *begin) __attribute__((weak));",
+  "__register_frame_info": "extern void __register_frame_info(const void *begin, void *object) __attribute__((weak));",
+  "g_heapInited": "extern s32 g_heapInited;",
+  "g_heapUid": "extern SceUID g_heapUid[2]; /* fpl uids */"
+ }
+}

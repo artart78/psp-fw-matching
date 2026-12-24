@@ -1,0 +1,41 @@
+{
+ "funcs": {
+  "Kprintf": "M2C_UNK Kprintf(const char *, ...);",
+  "func_00001208": "s32 func_00001208(void);",
+  "func_00001284": "s32 func_00001284(void);",
+  "func_000012D0": "s32 func_000012D0(InitModInfo *mod);",
+  "func_00001BB4": "M2C_UNK func_00001BB4(M2C_UNK, M2C_UNK, M2C_UNK);",
+  "memset": "M2C_UNK memset(M2C_UNK, M2C_UNK, M2C_UNK);",
+  "module_reboot_before": "s32 module_reboot_before(void);",
+  "sceKernelApplicationType": "s32 sceKernelApplicationType(void);",
+  "sceKernelFillFreeBlock": "s32 sceKernelFillFreeBlock(M2C_UNK, M2C_UNK);",
+  "sceKernelGetChunk": "s32 sceKernelGetChunk(s32 arg0);",
+  "sceKernelInitApitype": "s32 sceKernelInitApitype(void);",
+  "sceKernelInitFileName": "s32 sceKernelInitFileName(void);",
+  "sceKernelQueryMemoryPartitionInfo": "s32 sceKernelQueryMemoryPartitionInfo(s32 pid, SceSysmemPartitionInfo *info);",
+  "sceKernelRegisterChunk": "s32 sceKernelRegisterChunk(u32 chunkId, s32 blockId);",
+  "sceKernelReleaseChunk": "s32 sceKernelReleaseChunk(u32 chunkId);",
+  "sceKernelShowIntrHandlerInfo": "s32 sceKernelShowIntrHandlerInfo(void);",
+  "sceKernelShowIntrMaskTime": "s32 sceKernelShowIntrMaskTime(void);",
+  "sceKernelStartIntrLogging": "s32 sceKernelStartIntrLogging(void);",
+  "sceKernelVolatileMemUnlock": "s32 sceKernelVolatileMemUnlock(s32);"
+ },
+ "types": {
+  "InitModInfo": "typedef struct {\n    u32 unk0;\n    u32 unk4; /* base address */\n    u32 unk8; /* size */\n} InitModInfo; /* partial */",
+  "SceInitVshArgs": "typedef struct {\n    u32 size;\n    u32 unk4;\n    u32 unk8;\n#if FW_VERSION == 102 || FW_VERSION == 103\n    u32 unk8b;\n#endif\n    u32 unkC;\n    u32 unk10;\n    u32 unk14;\n    u32 unk18;\n#if FW_VERSION == 100\n    u32 unk1C;\n#endif\n} SceInitVshArgs;",
+  "SceInitVshParam": "typedef struct {\n    u32 size; /* SceKernelLoadExecVSHParam */\n    u32 args;\n    void *argp;\n    const char *key;\n    u32 vshmainArgsSize;\n    void *vshmainArgs;\n    char *configFile;\n    u32 unk4;\n    u32 flags;\n    SceInitVshArgs defArgs;\n} SceInitVshParam;\n#if FW_VERSION < 150\ntypedef char chk_SceInitVshParam[(sizeof(SceInitVshParam) == 0x44) ? 1 : -1];\n#endif",
+  "SceSysmemPartitionInfo": "typedef struct {\n    u32 size;\n    u32 startAddr;\n    u32 memSize;\n    u32 attr;\n} SceSysmemPartitionInfo;"
+ },
+ "vars": {
+  "D_00001DC8": "extern char D_00001DC8[];",
+  "D_00001EB8": "extern char D_00001EB8[];",
+  "D_00002248": "extern s32 D_00002248[];",
+  "D_000023B0": "extern s32 D_000023B0;",
+  "D_000023D4": "extern s32 D_000023D4;",
+  "D_00002450": "extern s32 D_00002450;",
+  "D_00002520": "extern s32 D_00002520;",
+  "D_00002620": "extern s32 D_00002620;",
+  "D_00002644": "extern s32 D_00002644;",
+  "g_vshParam": "extern SceInitVshParam g_vshParam;"
+ }
+}

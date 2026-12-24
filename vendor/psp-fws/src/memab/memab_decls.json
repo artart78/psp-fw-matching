@@ -1,0 +1,13 @@
+{
+ "funcs": {
+  "module_start": "s32 module_start(void);",
+  "module_stop": "s32 module_stop(void);",
+  "sceKernelCreateSema": "s32 sceKernelCreateSema(void *, u32, s32, s32, void *);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(s32);"
+ },
+ "vars": {
+  "D_000028E0": "extern s32 D_000028E0;",
+  "D_00002EA0": "extern s32 D_00002EA0;",
+  "D_00003A78": "extern s32 D_00003A78;"
+ }
+}

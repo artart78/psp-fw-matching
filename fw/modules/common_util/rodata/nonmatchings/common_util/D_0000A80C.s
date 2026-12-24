@@ -1,0 +1,4 @@
+	.align 2
+	.globl D_0000A80C
+D_0000A80C:
+	.byte 0x00, 0x00, 0x00, 0x00

@@ -1,0 +1,52 @@
+	.set noreorder
+
+#include "pspimport.s"
+
+#ifdef F_InterruptManagerForKernel_weak_0000
+	IMPORT_START InterruptManagerForKernel, 0x00090000, 5
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0001
+	IMPORT_FUNC InterruptManagerForKernel, 0x092968F4, sceKernelCpuSuspendIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0002
+	IMPORT_FUNC InterruptManagerForKernel, 0x5F10D406, sceKernelCpuResumeIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0003
+	IMPORT_FUNC InterruptManagerForKernel, 0x3B84732D, sceKernelCpuResumeIntrWithSync
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0004
+	IMPORT_FUNC InterruptManagerForKernel, 0xFE28C6D9, sceKernelIsIntrContext
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0005
+	IMPORT_FUNC InterruptManagerForKernel, 0x58DD8978, sceKernelRegisterIntrHandler
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0006
+	IMPORT_FUNC InterruptManagerForKernel, 0x15894D0B, sceKernelSetUserModeIntrHanlerAcceptable
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0007
+	IMPORT_FUNC InterruptManagerForKernel, 0xF987B1F0, sceKernelReleaseIntrHandler
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0008
+	IMPORT_FUNC InterruptManagerForKernel, 0x4D6E7305, sceKernelEnableIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0009
+	IMPORT_FUNC InterruptManagerForKernel, 0xD774BA45, sceKernelDisableIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0010
+	IMPORT_FUNC InterruptManagerForKernel, 0xCDC86B64, sceKernelCallSubIntrHandler
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0011
+	IMPORT_FUNC InterruptManagerForKernel, 0xCA04A2B9, sceKernelRegisterSubIntrHandler
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0012
+	IMPORT_FUNC InterruptManagerForKernel, 0xD61E6961, sceKernelReleaseSubIntrHandler
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0013
+	IMPORT_FUNC InterruptManagerForKernel, 0xFB8E22EC, sceKernelEnableSubIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0014
+	IMPORT_FUNC InterruptManagerForKernel, 0x8A389411, sceKernelDisableSubIntr
+#endif
+#ifdef F_InterruptManagerForKernel_weak_0015
+	IMPORT_FUNC InterruptManagerForKernel, 0x30C08374, sceKernelGetCpuClockCounter
+#endif

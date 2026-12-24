@@ -1,0 +1,31 @@
+{
+ "funcs": {
+  "func_00000170": "s32 func_00000170(struct Unk_func_00000170_0 *arg0, struct Unk_func_00000170_1 *arg1, s32 arg2);",
+  "func_0000019C": "s32 func_0000019C(struct Unk_func_0000019C_0 *arg0, struct Unk_func_0000019C_1 *arg1, s32 arg2);",
+  "func_000001CC": "s32 func_000001CC(struct Unk_func_000001CC_0 *arg0, struct Unk_func_000001CC_1 *arg1, s32 arg2);",
+  "func_000004E0": "s32 func_000004E0(s32 arg0, s32 arg1);",
+  "func_0000050C": "s32 func_0000050C(s32 arg0, s32 arg1);",
+  "func_000017C4": "s32 func_000017C4(void);",
+  "func_00001840": "s32 func_00001840(void);",
+  "func_00003610": "void func_00003610(void);",
+  "func_00003B58": "void func_00003B58(void);",
+  "sceUsbstorRecvData": "s32 sceUsbstorRecvData(s32, s32, s32);",
+  "sceUsbstorSendData": "s32 sceUsbstorSendData(s32, s32, s32);"
+ },
+ "types": {
+  "D_00005150_s": "struct D_00005150_s {\n    u8 pad0[0x48];\n    volatile s32 unk48;\n    volatile s32 unk4C;\n    volatile s32 unk50;\n    u8 pad54[0x10];\n    volatile s32 unk64;\n    volatile s32 unk68;\n    u8 pad6C[0x4];\n    volatile s32 unk70;\n    volatile s32 unk74;\n};",
+  "Unk_func_00000170_0": "struct Unk_func_00000170_0 {\n    u8 pad0[0x7];\n    u8 unk7;\n};",
+  "Unk_func_00000170_1": "struct Unk_func_00000170_1 {\n    u8 pad0[0x1];\n    s8 unk1;\n    s8 unk2;\n    s8 unk3;\n};",
+  "Unk_func_0000019C_0": "struct Unk_func_0000019C_0 {\n    u8 pad0[0xA];\n    u8 unkA;\n};",
+  "Unk_func_0000019C_1": "struct Unk_func_0000019C_1 {\n    u8 pad0[0x1];\n    s8 unk1;\n    s8 unk2;\n    s8 unk3;\n};",
+  "Unk_func_000001CC_0": "struct Unk_func_000001CC_0 {\n    u8 pad0[0x8];\n    u8 unk8;\n    u8 unk9;\n};",
+  "Unk_func_000001CC_1": "struct Unk_func_000001CC_1 {\n    u8 pad0[0x1];\n    s8 unk1;\n    s8 unk2;\n    s8 unk3;\n};"
+ },
+ "vars": {
+  "D_00004B00": "extern M2C_UNK D_00004B00;",
+  "D_00004B48": "extern u32 *D_00004B48;",
+  "D_00005150": "extern struct D_00005150_s D_00005150;",
+  "D_00005170": "extern M2C_UNK D_00005170;",
+  "D_000051A0_v250": "extern M2C_UNK D_000051A0_v250;"
+ }
+}

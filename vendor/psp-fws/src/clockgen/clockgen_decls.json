@@ -1,0 +1,35 @@
+{
+ "funcs": {
+  "func_00000318": "s32 func_00000318(void);",
+  "func_00000414": "s32 func_00000414(void);",
+  "func_0000041C": "s32 func_0000041C(void);",
+  "func_00000468": "s32 func_00000468(s32 arg0);",
+  "func_00000614": "s32 func_00000614(s32 bus, s32 mode);",
+  "func_000006C0": "s32 func_000006C0(u32 idx, s32 val);",
+  "module_reboot_before": "s32 module_reboot_before(void);",
+  "module_start": "s32 module_start(void);",
+  "sceClockgenAudioClkDisable": "void sceClockgenAudioClkDisable(void);",
+  "sceClockgenAudioClkEnable": "void sceClockgenAudioClkEnable(void);",
+  "sceClockgenEnd": "s32 sceClockgenEnd(void);",
+  "sceClockgenGetRevision": "s32 sceClockgenGetRevision(void);",
+  "sceClockgenInit": "s32 sceClockgenInit(void);",
+  "sceClockgenLeptonClkDisable": "void sceClockgenLeptonClkDisable(void);",
+  "sceClockgenLeptonClkEnable": "void sceClockgenLeptonClkEnable(void);",
+  "sceI2cMasterTransmit": "s32 sceI2cMasterTransmit(u32 addr, u8 *data, s32 size);",
+  "sceI2cMasterTransmitReceive": "s32 sceI2cMasterTransmitReceive(u32 tAddr, u8 *tData, s32 tSize, u32 rAddr, u8 *rData, s32 rSize);",
+  "sceI2cSetClock": "s32 sceI2cSetClock(s32, s32);",
+  "sceKernelCreateSema": "SceUID sceKernelCreateSema(const char *name, u32 attr, s32 init, s32 max, void *opt);",
+  "sceKernelDeleteSema": "s32 sceKernelDeleteSema(s32);",
+  "sceKernelRegisterSysEventHandler": "s32 sceKernelRegisterSysEventHandler(void *handler);",
+  "sceKernelSignalSema": "s32 sceKernelSignalSema(s32, s32);",
+  "sceKernelUnregisterSysEventHandler": "M2C_UNK sceKernelUnregisterSysEventHandler(M2C_UNK *);",
+  "sceKernelWaitSema": "s32 sceKernelWaitSema(SceUID id, s32 signal, u32 *timeout);"
+ },
+ "types": {
+  "ClockgenContext": "typedef struct {\n    SceUID mutex;\n#if FW_VERSION >= 201\n    s32 protocol;\n#endif\n    s8 curReg[3];\n    s8 oldReg[1];\n} ClockgenContext;"
+ },
+ "vars": {
+  "D_00000930": "extern ClockgenContext D_00000930;",
+  "D_0000093C": "extern s32 D_0000093C;"
+ }
+}

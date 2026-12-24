@@ -1,0 +1,28 @@
+{
+ "funcs": {
+  "func_0000003C": "s32 func_0000003C(void);",
+  "func_000000E8": "s32 func_000000E8(void);",
+  "func_00000124": "s32 func_00000124(void);",
+  "func_00000160": "s32 func_00000160(void);",
+  "func_0000016C": "s32 func_0000016C(void);",
+  "func_00000178": "s32 func_00000178(void);",
+  "func_00000184": "s32 func_00000184(void);",
+  "func_00000190": "u32 func_00000190(void);",
+  "func_00000214": "void func_00000214(u32 mask, u32 val);",
+  "func_000002D0": "s32 func_000002D0(s32 arg);",
+  "func_00000360": "s32 func_00000360(void);",
+  "func_0000036C": "s32 func_0000036C(void);",
+  "sceKernelCpuResumeIntr": "s32 sceKernelCpuResumeIntr(s32 intr);",
+  "sceKernelCpuResumeIntrWithSync": "s32 sceKernelCpuResumeIntrWithSync(s32 intr);",
+  "sceKernelCpuSuspendIntr": "s32 sceKernelCpuSuspendIntr(void);",
+  "sceKernelSm1RegisterOperations": "s32 sceKernelSm1RegisterOperations(const SceSm1Operations *ops);"
+ },
+ "types": {
+  "SceSm1": "typedef struct {\n    s32 count;\n    s32 magic; /* 0xB1800000 */\n    s32 unk2; /* 0xB1800002 */\n    s32 unk30; /* 0xB1800030 */\n    s32 unk20; /* 0xB1800020 */\n} SceSm1;",
+  "SceSm1Operations": "typedef struct {\n    s32 size;\n    void *ops[11];\n} SceSm1Operations;"
+ },
+ "vars": {
+  "g_sm1": "extern SceSm1 g_sm1;",
+  "g_sm1Ops": "extern const SceSm1Operations g_sm1Ops;"
+ }
+}

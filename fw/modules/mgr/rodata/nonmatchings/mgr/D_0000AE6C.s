@@ -1,0 +1,4 @@
+	.align 2
+	.globl D_0000AE6C
+D_0000AE6C:
+	.byte 0x18, 0x61, 0x18, 0x62

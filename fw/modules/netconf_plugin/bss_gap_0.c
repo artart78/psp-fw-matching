@@ -1,0 +1,27 @@
+typedef unsigned char u8;
+
+u8 D_00020000[0x4] __attribute__((section(".bss")));
+u8 D_00020004[0x18] __attribute__((section(".bss")));
+u8 D_000203E4[0x4] __attribute__((section(".bss")));
+u8 D_00012C10[0x4] __attribute__((section(".bss")));
+u8 D_00012C14[0x4] __attribute__((section(".bss")));
+u8 D_00012C18[0x4] __attribute__((section(".bss")));
+u8 D_00012C1C[0x4] __attribute__((section(".bss")));
+u8 D_00020404[0x4] __attribute__((section(".bss")));
+u8 D_00012C24[0x4] __attribute__((section(".bss")));
+u8 D_00012C28[0x4] __attribute__((section(".bss")));
+u8 D_00012C2C[0x4] __attribute__((section(".bss")));
+u8 D_00012C30[0x8] __attribute__((section(".bss")));
+u8 D_00012C38[0x10] __attribute__((section(".bss")));
+u8 D_00012C48[0x68] __attribute__((section(".bss")));
+u8 D_00012CB0[0xe8] __attribute__((section(".bss")));
+u8 D_00012D98[0x108] __attribute__((section(".bss")));
+u8 D_00012EA0[0x4] __attribute__((section(".bss")));
+u8 D_00020474[0x50] __attribute__((section(".bss")));
+u8 D_000204C4[0x4] __attribute__((section(".bss")));
+u8 D_000204C8[0x4] __attribute__((section(".bss")));
+u8 D_00012EFC[0x4] __attribute__((section(".bss")));
+u8 D_00012F00[0x7c] __attribute__((section(".bss")));
+u8 D_00012F7C[0x100] __attribute__((section(".bss")));
+u8 D_0001307C[0x4] __attribute__((section(".bss")));
+u8 D_00013080[0x4] __attribute__((section(".bss")));

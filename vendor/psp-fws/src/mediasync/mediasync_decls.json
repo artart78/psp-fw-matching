@@ -1,0 +1,45 @@
+{
+ "funcs": {
+  "Kprintf": "s32 Kprintf(const char *fmt, ...);",
+  "func_00000124": "s32 func_00000124(void);",
+  "func_00000298": "s32 func_00000298(void);",
+  "func_00000454": "s32 func_00000454(s32 stat);",
+  "func_000004CC": "s32 func_000004CC(void);",
+  "func_000005BC": "s32 func_000005BC(s32 mode, const char *drive);",
+  "sceIoDevctl": "s32 sceIoDevctl(const char *dev, u32 cmd, void *indata, s32 inlen, void *outdata, s32 outlen);",
+  "sceKernelCreateCallback": "SceUID sceKernelCreateCallback(const char *name, void *func, void *arg);",
+  "sceKernelCreateEventFlag": "SceUID sceKernelCreateEventFlag(const char *name, s32 attr, s32 bits, void *opt);",
+  "sceKernelDeleteCallback": "s32 sceKernelDeleteCallback(SceUID cb);",
+  "sceKernelDeleteEventFlag": "s32 sceKernelDeleteEventFlag(SceUID evf);",
+  "sceKernelGetBlockHeadAddr": "void *sceKernelGetBlockHeadAddr(SceUID uid);",
+  "sceKernelGetChunk": "SceUID sceKernelGetChunk(s32 id);",
+  "sceKernelInitApitype": "u32 sceKernelInitApitype(void);",
+  "sceKernelInitFileName": "char *sceKernelInitFileName(void);",
+  "sceKernelSetEventFlag": "s32 sceKernelSetEventFlag(s32, u32);",
+  "sceKernelWaitEventFlagCB": "s32 sceKernelWaitEventFlagCB(SceUID evf, u32 bits, u32 wait, u32 *outBits, u32 *timeout);",
+  "sceLfatfsStop": "void sceLfatfsStop(void);",
+  "sceLfatfsWaitReady": "void sceLfatfsWaitReady(void);",
+  "sceUmdActivate": "s32 sceUmdActivate(s32 mode, const char *drive);",
+  "sceUmdCheckMedium": "s32 sceUmdCheckMedium(void);",
+  "sceUmdGetErrorStat": "s32 sceUmdGetErrorStat(void);",
+  "sceUmdRegisterUMDCallBack": "s32 sceUmdRegisterUMDCallBack(SceUID cb);",
+  "sceUmdUnRegisterUMDCallBack": "s32 sceUmdUnRegisterUMDCallBack(SceUID cb);",
+  "sceUmdWaitDriveStat": "s32 sceUmdWaitDriveStat(s32 stat);",
+  "strncmp": "s32 strncmp(const char *, const char *, u32);"
+ },
+ "types": {
+  "SceMediaSyncParam": "typedef struct {\n    SceSize size;\n    s32 unk4[3];\n    s32 err;\n    s32 unk14[3];\n} SceMediaSyncParam;",
+  "SceMediaSyncUmd": "typedef struct {\n    s32 err;\n    SceUID evf;\n} SceMediaSyncUmd;"
+ },
+ "vars": {
+  "D_00000858": "extern char D_00000858[];",
+  "D_00000864": "extern char D_00000864[];",
+  "D_00000894": "extern char D_00000894[];",
+  "D_000008D4": "extern char D_000008D4[];",
+  "D_00000984": "extern SceMediaSyncUmd D_00000984;",
+  "D_00000988": "extern s32 D_00000988;",
+  "D_0000098C": "extern SceMediaSyncParam D_0000098C;",
+  "D_00006E10": "extern char D_00006E10[];",
+  "D_00006E38": "extern char D_00006E38[];"
+ }
+}
